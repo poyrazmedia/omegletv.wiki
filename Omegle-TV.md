@@ -2,10 +2,11 @@
 
 OleyTV, dünyanın dört bir yanından insanlarla rastgele video sohbet etmenin keyfini çıkarabileceğiniz güvenilir ve eğlenceli bir platformdur. [Omegle TV](https://oleytv.com/) ve benzeri video chat platformlarına alternatif olarak, kullanıcı dostu arayüzüyle sadece sohbet değil, aynı zamanda yeni arkadaşlar edinmenizi ve farklı kültürleri keşfetmenizi sağlar.
 
-# Neden OleyTV?
-    Rastgele Sohbet Deneyimi: [Omegle TV](https://omegle.oleytv.com/), sizi yeni insanlarla tanıştırır ve dünyayı keşfetmenizi sağlar. Tek bir tıklama ile rastgele bir sohbet başlatabilir, farklı ülkelerden insanlarla iletişim kurabilirsiniz.
-    Güvenli ve Keyifli: Platformumuzda güvenlik ve gizliliğinize büyük önem veriyoruz. Sohbetleriniz güvenli ve denetlenmiş bir ortamda gerçekleşir.
-    Omegle TV Alternatifi: Omegle TV’yi seviyorsanız, OleyTV’yi de beğeneceksiniz. Omegle ve diğer video sohbet platformlarından farklı olarak, arayüzümüz ve kullanım kolaylığımızla sizi tatmin edeceğiz.
+## Neden Oley TV?
+Rastgele Sohbet Deneyimi: [Omegle TV](https://omegle.oleytv.com/), sizi yeni insanlarla tanıştırır ve dünyayı keşfetmenizi sağlar. Tek bir tıklama ile rastgele bir sohbet başlatabilir, farklı ülkelerden insanlarla iletişim kurabilirsiniz.
+Güvenli ve Keyifli: Platformumuzda güvenlik ve gizliliğinize büyük önem veriyoruz. Sohbetleriniz güvenli ve denetlenmiş bir ortamda gerçekleşir.
+Omegle TV Alternatifi: Omegle TV’yi seviyorsanız, OleyTV’yi de beğeneceksiniz. Omegle ve diğer video sohbet platformlarından farklı olarak, arayüzümüz ve kullanım kolaylığımızla sizi tatmin edeceğiz.
+    
 
 ## Öne Çıkan Özellikler
 
