@@ -12,13 +12,13 @@ A Secure and Fun Experience: Your privacy is important to us. We ensure that all
 
 Key Features
 
-    Instant Connections: Get connected to random users from anywhere in the world with just a click of a button.
-    Fun and Interactive: Engage in entertaining conversations and explore various chat rooms for diverse interactions.
-    Global Networking: Meet and chat with individuals from different countries, cultures, and backgrounds.
+Instant Connections: Get connected to random users from anywhere in the world with just a click of a button.
+Fun and Interactive: Engage in entertaining conversations and explore various chat rooms for diverse interactions.
+Global Networking: Meet and chat with individuals from different countries, cultures, and backgrounds.
 
 Start Chatting Now!
 
 Explore the exciting world of random video chats and enjoy chatting with people worldwide. Check out our platform today:
 
-    [Visit OleyTV](https://www.oleytv.com/)
-    [Omegle TV Alternative Chat](https://omegle.oleytv.com/)
+[Visit OleyTV](https://www.oleytv.com/)
+[Omegle TV Alternative Chat](https://omegle.oleytv.com/)
