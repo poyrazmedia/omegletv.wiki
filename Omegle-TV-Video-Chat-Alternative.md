@@ -6,9 +6,9 @@ OleyTV is a modern, easy-to-use platform offering a fun and secure way to connec
 
 Why Choose OleyTV?
 
-    Seamless Video Chat: OleyTV provides an intuitive and fast connection to people across the globe. Simply click and start chatting with new people instantly!
-    A Secure and Fun Experience: Your privacy is important to us. We ensure that all conversations on OleyTV take place in a secure and monitored environment.
-    [Omegle TV](https://omegle.oleytv.com/) Alternative: If you enjoy chatting on Omegle TV, you’ll love OleyTV’s fresh features and enhanced experience, making it the perfect platform for random video chats.
+Seamless Video Chat: OleyTV provides an intuitive and fast connection to people across the globe. Simply click and start chatting with new people instantly!
+A Secure and Fun Experience: Your privacy is important to us. We ensure that all conversations on OleyTV take place in a secure and monitored environment.
+[Omegle TV](https://omegle.oleytv.com/) Alternative: If you enjoy chatting on Omegle TV, you’ll love OleyTV’s fresh features and enhanced experience, making it the perfect platform for random video chats.
 
 Key Features
 
